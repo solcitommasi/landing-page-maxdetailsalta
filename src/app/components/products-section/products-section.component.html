@@ -1,0 +1,30 @@
+<section id="productos" class="products section-padding">
+  <div class="container">
+      <div class="section-header">
+          <h2>Productos de Limpieza y Detailing</h2>
+          <p>Ofrecemos los mejores productos y accesorios para que mantengas tu vehículo como un profesional.</p>
+      </div>
+      
+      <div class="bento-grid">
+          @for (product of products; track product.name; let i = $index) {
+            <div class="bento-card" [style.--index]="i">
+                <div class="card-title-row">
+                    <h3>{{ product.name }}</h3>
+                    <span class="card-icon" [innerHTML]="product.icon"></span>
+                </div>
+            </div>
+          }
+      </div>
+
+      <div class="brands-section">
+          <h3>Nuestras Marcas</h3>
+          <div class="brands-grid">
+              @for (logo of brandLogos; track logo) {
+                  <div class="brand-chip">
+                      <img [src]="logo" alt="Marca de producto" class="brand-logo-img">
+                  </div>
+              }
+          </div>
+      </div>
+  </div>
+</section>

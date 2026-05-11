@@ -1,0 +1,140 @@
+.section-header {
+  margin-bottom: 64px;
+  max-width: 600px;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.bento-card {
+  background: var(--bg-card);
+  border: var(--glass-border);
+  border-left: 3px solid var(--primary);
+  backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bento-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 180, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 15px 40px rgba(0, 180, 255, 0.15);
+}
+
+.bento-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.8) 100%);
+  z-index: 0;
+}
+
+.bento-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bento-card h3 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  opacity: 0.9;
+}
+
+.brands-section {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: var(--glass-border);
+}
+
+.brands-section h3 {
+  margin-bottom: 24px;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.brands-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.brand-chip {
+  background: rgba(255, 255, 255, 0.05);
+  border: var(--glass-border);
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo-img {
+  height: 40px;
+  width: 100px;
+  object-fit: contain;
+  filter: grayscale(100%) brightness(200%);
+  transition: var(--transition);
+}
+
+.brand-chip:hover {
+  background: rgba(0, 180, 255, 0.1);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.brand-chip:hover .brand-logo-img {
+  filter: grayscale(0%) brightness(100%);
+}
+
+@media (max-width: 900px) {
+  .bento-grid {
+      grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .bento-grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
+  }
+  .bento-card {
+      position: sticky;
+      top: calc(80px + var(--index) * 15px);
+      background-color: #0b1120;
+      box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.4);
+      z-index: calc(var(--index) + 1);
+  }
+}

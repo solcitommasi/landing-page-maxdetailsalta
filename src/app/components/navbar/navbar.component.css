@@ -28,8 +28,11 @@
 }
 
 .logo-img {
-  max-height: 50px;
+  max-height: 75px;
   width: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
   display: block;
 }
 

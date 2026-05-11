@@ -17,44 +17,44 @@ export interface IReview {
 export class ReviewsMarqueeComponent {
   reviews: IReview[] = [
     {
-      name: 'José Mariano Vargas',
-      text: 'Excelente trabajo de los chicos, muy buena atención, en un día y medio me entregaron el auto como nuevo.',
+      name: 'Rocio Nazr Garcia',
+      text: 'Excelente atención de parte del personal. Muy recomendables.',
       stars: '★★★★★'
     },
     {
-        name: 'Jorge Villena',
-        text: 'Trabajo espectacular de tratamiento cerámico y PPF. Destaco la seriedad y honradez con las cosas del interior. Lo recomiendo.',
-        stars: '★★★★★'
+      name: 'Diego Quiroga',
+      text: 'Buena ubicación, muy amable el dueño y excelentes precios',
+      stars: '★★★★★'
     },
     {
-        name: 'Matias Galeano',
-        text: 'Excelente experiencia. Hicimos trabajo de PPF y el resultado fue impecable. Atención cálida y profesional.',
-        stars: '★★★★★'
+      name: 'Gonzalo Alejandro Flores',
+      text: 'Son unos maestros en lo que hacen. Gente de primera.',
+      stars: '★★★★★'
     },
     {
-        name: 'Agustina Belen Cabrera',
-        text: 'Los chicos hicieron magia, le dieron vida al color. Precio calidad excelente. Súper recomendable.',
-        stars: '★★★★★'
+      name: 'Isidro Martinez',
+      text: 'Excelente trabajo en un parabrisas viejo que lo pulieron!',
+      stars: '★★★★★'
     },
     {
-        name: 'Sebastian Diaz Villalba',
-        text: 'Manejaron mi camioneta y quedó más nueva que un 0KM. Profesionales, cordiales y atentos. Súper recomendable, ni la piensen.',
-        stars: '★★★★★'
+      name: 'Agustin Echenique',
+      text: 'Variedad de productos y excelente atención',
+      stars: '★★★★★'
     },
     {
-        name: 'David Gual',
-        text: 'Excelente servicio, muy atentos a todos los detalles y súper cordiales. Del trabajo final ni hablar... Un lujo realmente.',
-        stars: '★★★★★'
+      name: 'Nicolas Nazr',
+      text: 'Excelente atención',
+      stars: '★★★★★'
     },
     {
-        name: 'Linda Diaz Fernandez',
-        text: 'Excelente atención y por sobre todo el trabajo es impecable! Están en todos los detalles! SÚPER RECOMENDABLE.',
-        stars: '★★★★★'
+      name: 'Saro Danielian',
+      text: 'Son profesionales y muy amables',
+      stars: '★★★★★'
     },
     {
-        name: 'Maruu Estrella',
-        text: 'Tremendo trabajo de pulido de ópticas! Recomendadísimo!!',
-        stars: '★★★★★'
+      name: 'Lauro Paz',
+      text: 'Muy buena atención',
+      stars: '★★★★★'
     }
   ];
 

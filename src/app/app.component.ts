@@ -7,6 +7,7 @@ import { ServicesGridComponent } from './components/services-grid/services-grid.
 import { GalleryCarouselComponent } from './components/gallery-carousel/gallery-carousel.component';
 import { ReviewsMarqueeComponent } from './components/reviews-marquee/reviews-marquee.component';
 import { FooterComponent } from './components/footer/footer.component';
+import { ProductsSectionComponent } from './components/products-section/products-section.component';
 
 @Component({
   selector: 'app-root',
@@ -18,6 +19,7 @@ import { FooterComponent } from './components/footer/footer.component';
     ServicesGridComponent, 
     GalleryCarouselComponent, 
     ReviewsMarqueeComponent, 
+    ProductsSectionComponent,
     FooterComponent
   ],
   templateUrl: './app.component.html',
@@ -28,10 +30,20 @@ export class AppComponent {
   
   mouseX = 70;
   mouseY = 30;
+  isScrolled = false;
+
+  @HostListener('window:scroll', [])
+  onWindowScroll() {
+    this.isScrolled = window.scrollY > 300;
+  }
 
   @HostListener('document:mousemove', ['$event'])
   onMouseMove(e: MouseEvent) {
     this.mouseX = (e.clientX / window.innerWidth) * 100;
     this.mouseY = (e.clientY / window.innerHeight) * 100;
+  }
+
+  scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }

@@ -65,7 +65,10 @@
 }
 
 .logo-img {
-  max-width: 100px;
+  max-width: 130px;
   height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
   display: block;
 }

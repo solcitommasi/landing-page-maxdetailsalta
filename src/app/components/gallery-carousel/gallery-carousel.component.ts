@@ -12,9 +12,12 @@ export class GalleryCarouselComponent {
   @ViewChild('viewport') viewport!: ElementRef<HTMLDivElement>;
 
   baseImages = [
-    'carrousel1.jpg',
-    'carrousel2.jpg',
-    'carrousel3.jpg'
+    'carrousel1.png',
+    'carrousel2.png',
+    'carrousel3.png',
+    'carrousel4.png',
+    'carrousel5.png',
+    'carrousel6.png'
   ];
 
   /* Repetimos las imágenes para crear un efecto infinito continuo */
