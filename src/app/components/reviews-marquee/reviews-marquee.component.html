@@ -1,0 +1,40 @@
+<section id="opiniones" class="reviews section-padding">
+  <div class="container">
+      <div class="section-header text-center">
+          <h2>Lo Que Dicen Nuestros Clientes</h2>
+          <p>Sus palabras son nuestra mejor garantía. Honestidad y seriedad comprobable.</p>
+      </div>
+  </div>
+  
+  <div class="marquee-container">
+      <div class="marquee-content">
+          @for (iter of getRepeator(4); track iter) {
+            @for (review of firstRow; track review.name) {
+              <div class="review-card">
+                  <div class="review-header">
+                      <span class="reviewer-name">{{ review.name }}</span>
+                      <span class="review-stars">{{ review.stars }}</span>
+                  </div>
+                  <p class="review-text">"{{ review.text }}"</p>
+              </div>
+            }
+          }
+      </div>
+  </div>
+  
+  <div class="marquee-container marquee-reverse">
+      <div class="marquee-content reverse">
+          @for (iter of getRepeator(4); track iter) {
+            @for (review of secondRow; track review.name) {
+              <div class="review-card">
+                  <div class="review-header">
+                      <span class="reviewer-name">{{ review.name }}</span>
+                      <span class="review-stars">{{ review.stars }}</span>
+                  </div>
+                  <p class="review-text">"{{ review.text }}"</p>
+              </div>
+            }
+          }
+      </div>
+  </div>
+</section>

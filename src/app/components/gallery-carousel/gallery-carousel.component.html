@@ -1,0 +1,25 @@
+<section id="resultados" class="results section-padding">
+  <div class="container container-wide">
+      <div class="section-header text-center" style="margin-bottom: 24px;">
+          <h2>Nuestros Trabajos</h2>
+      </div>
+      
+      <div class="carousel-container">
+          <button class="arrow prev" 
+                  (click)="scroll(-1)">&#10094;</button>
+          
+          <div class="carousel-viewport" #viewport>
+              <div class="carousel-track">
+                  @for (img of images; track $index) {
+                      <div class="carousel-slide">
+                          <img [src]="img" alt="Trabajo Realizado" class="carousel-img">
+                      </div>
+                  }
+              </div>
+          </div>
+          
+          <button class="arrow next" 
+                  (click)="scroll(1)">&#10095;</button>
+      </div>
+  </div>
+</section>

@@ -1,0 +1,72 @@
+.hero {
+  position: relative;
+  padding: 130px 0 40px;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at var(--x, 70%) var(--y, 30%), var(--primary-glow) 0%, transparent 40%);
+  z-index: -1;
+  opacity: 0.5;
+  transition: background 0.1s ease-out;
+}
+
+.hero-content {
+  max-width: 800px;
+  position: relative;
+  z-index: 1;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(0, 180, 255, 0.1);
+  color: var(--primary);
+  border: 1px solid rgba(0, 180, 255, 0.2);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.hero-actions a {
+  width: 220px;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-stats .stars {
+  color: #F59E0B;
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+  letter-spacing: 2px;
+}
+
+.stat-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}

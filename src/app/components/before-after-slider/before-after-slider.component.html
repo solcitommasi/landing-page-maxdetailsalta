@@ -1,0 +1,23 @@
+<section id="resultados" class="results section-padding bg-darker">
+  <div class="container">
+      <div class="section-header text-center">
+          <h2>La Magia de Nuestros Resultados</h2>
+          <p>Desliza para ver el asombroso cambio después de nuestro paso.</p>
+      </div>
+      
+      <div class="comparison-slider">
+          <div 
+            class="slider-wrapper" 
+            #sliderWrapper
+            (mousedown)="startSlide($event)"
+            (touchstart)="startSlide($event)"
+            [style.cursor]="isSliding ? 'ew-resize' : 'default'">
+              
+              <img src="despues.jpg" alt="Auto Brillante (Después)" class="img-after">
+              <img src="antes.jpg" alt="Auto Sucio/Opaco (Antes)" class="img-before" [style.clip-path]="'polygon(0 0, ' + position + '% 0, ' + position + '% 100%, 0 100%)'">
+              
+              <div class="slider-handle" [style.left.%]="position"></div>
+          </div>
+      </div>
+  </div>
+</section>

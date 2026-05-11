@@ -1,0 +1,18 @@
+.page-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at var(--x, 70%) var(--y, 30%), var(--primary-glow) 0%, transparent 40%);
+  z-index: -1;
+  opacity: 0.5;
+  transition: background 0.1s ease-out;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .page-bg {
+    display: none;
+  }
+}

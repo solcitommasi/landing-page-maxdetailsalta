@@ -1,0 +1,22 @@
+<section id="servicios" class="services section-padding">
+  <div class="container">
+      <div class="section-header">
+          <h2>Nuestros Servicios</h2>
+          <p>Los precios varían según el modelo, tamaño y estado del vehículo.</p>
+      </div>
+      
+      <div class="bento-grid">
+          @for (service of services; track service.id; let i = $index) {
+            <div class="bento-card" [ngClass]="service.gridClass" [style.--index]="i">
+                <div class="card-title-row">
+                    <h3>{{ service.title }}</h3>
+                    @if (service.icon) {
+                        <span class="card-icon" [innerHTML]="service.icon"></span>
+                    }
+                </div>
+                <p [innerHTML]="service.description"></p>
+            </div>
+          }
+      </div>
+  </div>
+</section>

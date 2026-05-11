@@ -1,0 +1,104 @@
+.section-header {
+  margin-bottom: 64px;
+  max-width: 600px;
+}
+
+.section-header.text-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.bento-card {
+  background: var(--bg-card);
+  border: var(--glass-border);
+  border-left: 3px solid var(--primary); /* Detalle celeste agregado */
+  backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bento-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 180, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 15px 40px rgba(0, 180, 255, 0.15); /* Sombreado celeste agregado */
+}
+
+.bento-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.8) 100%);
+  z-index: 0;
+}
+
+.bento-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.bento-card h3 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  opacity: 0.9;
+}
+
+.bento-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .bento-grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
+  }
+  .bento-card {
+      padding: 20px;
+      position: sticky;
+      top: calc(80px + var(--index) * 15px);
+      background-color: #0b1120; /* Fondo sólido oscuro para evitar superposición de textos por transparencia */
+      box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.4); /* Sombra superior para separar las tarjetas */
+      z-index: calc(var(--index) + 1);
+  }
+  .bento-card h3 {
+      font-size: 1.2rem;
+  }
+  .bento-card p {
+      font-size: 0.85rem;
+  }
+  .section-header {
+      margin-bottom: 32px;
+  }
+}
